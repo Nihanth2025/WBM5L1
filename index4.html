@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            background-color: lightblue;
+        }
+
+        button{
+            background-color: rgb(54, 221, 221);
+            color: rgb(163, 16, 16);
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <center>    
+    <h1>Table Generator</h1>
+    <label>Enter the number:</label>
+    <input type="number" name="number" id="number"><br><br>
+    <button onclick="mytable()">Click Me!</button><br><br>
+    <p id="result"></p>
+    </center>
+
+    <script>
+        function mytable() {
+            var n = Number(document.getElementById("number").value);
+            var table = ""
+            var i = 1;
+            while (i < 11) {
+                var num = n * i
+                table += "<br>  " + n + " X " + i + " = " + num;
+                i++;
+            }
+
+            document.getElementById("result").innerHTML = table;
+        }
+    </script>
+</body>
+</html>
